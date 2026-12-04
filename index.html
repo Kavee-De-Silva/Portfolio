@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal student developer portfolio" />
+    <title>Portfolio</title>
+
+    <!--Google Fonts-->
+    <link rel="preconnect" href="https://fonts.google.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet" />
+
+    <!--Main Stylesheet-->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!--Header Navigation-->
+    <header class="header" id="header">
+        <nav class="nav container" aria-label="Primary Navigation">
+            <a href="#home" class="nav__logo">
+            </a>
+            <ul class="nav__menu" id="nav-menu">
+                <li><a href="#home" class="nav__link_active">Home</a></li>
+                <li><a href="#about" class="nav__link">About</a></li>
+                <li><a href="#skills" class="nav__link">Skills</a></li>
+                <li><a href="#projects" class="nav__link">Projects</a></li>
+                <li><a href="#contact" class="nav__link">Contact</a></li>
+            </ul>
+
+            <div class="nav__actions">
+                <!--Theme Button (Dark/Light Mode)-->
+                <button type="button" class="icon-btn" id="theme-toggle" aria-label="toggle dark and light theme">
+                    <span class="theme-icon" id="theme-icon" aria-hidden="true">🔆</span>
+                </button>
+
+                <!--Mobile Menu Toggle Button-->
+                <button type="button" class="icon-btn nav__toggle" id="nav-toggle" aria-label="Open navigation menu"
+                    aria-expanded="false" aria-controls="nav-menu">
+                    <span class="hamburger"></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-------------- Hero Section----------------->
+        <section class="hero" id="home">
+            <div class="container hero__grid">
+                <div class="hero__content reveal">
+                    <span class="badge"></span>
+                    <span class="badge__dot"></span>Available for Internships &amp; Projects</span>
+
+                    <h1 class="hero__title">Hi, I'm<span class="gradient-text">Kaveesha De Silva</span></h1>
+
+                    <p class="hero__title">I am a <span class="typing-text" id="typing-text">Frontend
+                            Beginner</span><span class="cursor" aria-hidden="true"></span></p>
+
+                    <p class="hero__description">An enthusiastic Computer Science undergraduate passionate about
+                        crafting clean,responsive, and user-friendly websites
+                        using<strong>HTML</strong>,<strong>CSS</strong>and <strong>JavaScript</strong></p>
+
+                    <div class="hero__buttons">
+                        <a href="#projects" class="btn btn--primary">View My Projects</a>
+                        <a href="#contact" class="btn btn--outline">Get in Touch</a>
+                    </div>
+
+                    <div class="hero__buttons">
+                        <a href="https://github.com/" target="_blank" rel="noopener noreferrer"
+                            class="social-link">GitHub</a>
+                        <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer"
+                            class="social-link">LinkedIn</a>
+                        <a href="kaveeshanethu5@gmail.com" class="social-link">email</a>
+                    </div>
+                </div>
+
+                <!--Visual Developer Card -->
+                <div class="hero__visual reveal">
+                    <div class="profile-card">
+                        <div class="profile-card__header">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                            <span class="profile-card__filename">portfolio.js</span>
+                        </div>
+
+                        <div class="profile-card__avatar">
+                            <!-- Replace this SVG with an <img> tag of your photo if you prefer! -->
+                            <svg viewBox="0 0 120 120" class="avatar-svg" role="img"
+                                aria-label="Developer illustration">
+                                <defs>
+                                    <linearGradient id="avatarGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#6366f1" />
+                                        <stop offset="100%" stop-color="#06b6d4" />
+                                    </linearGradient>
+                                </defs>
+                                <circle cx="60" cy="60" r="56" fill="url(#avatarGrad)" opacity="0.2" />
+                                <circle cx="60" cy="46" r="20" fill="url(#avatarGrad)" />
+                                <path d="M26 100 C26 76, 94 76, 94 100" fill="url(#avatarGrad)" />
+                            </svg>
+                        </div>
+
+                        <pre class="code-snippet"><code><span class="code-keyword">const</span> <span class="code-var">student</span> = {
+  <span class="code-prop">name</span>: <span class="code-str">"Kaveesha De Silva"</span>,
+  <span class="code-prop">degree</span>: <span class="code-str">"Peason BTEC Higher National Diploma (HND) in computing"</span>,
+  <span class="code-prop">skills</span>: [<span class="code-str">"HTML"</span>, <span class="code-str">"CSS"</span>, <span class="code-str">"JS"</span>],
+  <span class="code-prop">lovesCoding</span>: <span class="code-bool">true</span>
+};</code></pre>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--==========ABOUT SECTION==========-->
+        <section class="about section" id="about">
+            <div class="container">
+                <div class="section__header reveal">
+                    <span class="section__tag">About Me</span>
+                    <h2 class="section__title">Turning Ideas Into Interactive Web Experiences</h2>
+                </div>
+
+                <div class="about__grid">
+                    <div class="about__text card reveal">
+                        <h3>Who an I</h3>
+                        <p>I'm a university student currently learning full-stack web development and software
+                            engineering. I enjoy breaking down complex problems into simple, clean, and intuitive
+                            interfaces.</p>
+                        <p>I have basic knowledge of Java, HTML, CSS, JavaScript, and SQL. I enjoy
+                            designing user-friendly interfaces, developing applications, and solving problems. I am
+                            always eager to learn new technologies, improve my skills, and grow as a software developer.
+                        </p>
+
+                        <ul class="about__info-list">
+                            <li><strong>University:</strong>Institute of Computer Engineering &amp; Technology</li>
+                            <li><strong>Focus:</strong> Web Development &amp; UI Design</li>
+                            <li><strong>Location:</strong>Panadura, Sri Lanka</li>
+                            <li><strong>Status</strong>Open to Junior / Intern Roles</li>
+                        </ul>
+                    </div>
+
+                    <div class="about__stats reveal">
+                        <div class="stat-card card">
+                            <span class="stat-card__number">3+</span>
+                            <span class="stat-card__label">Completed Projects</span>
+                        </div>
+                        <div class="stat-card card">
+                            <span class="stat-card__number">8+</span>
+                            <span class="stat-card__label">Technologies Explored</span>
+                        </div>
+                        <div class="stat-card card">
+                            <span class="stat-card__number">2027</span>
+                            <span class="stat-card__label">Responsive Design</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--==========SKILL SECTION==========-->
+        <section class="skills section" id="skills">
+            <div class="container">
+                <div class="section__header reveal">
+                    <span class="section__tag">My Toolkit</span>
+                    <h2 class="section__title">Skills &amp; Technologies</h2>
+                    <p class="section__subtitle">Core technologies and tools I use to design, build, and test my
+                        university and personal projects.</p>
+                </div>
+
+                <div class="skills__grid">
+                    <!-- Skill Category 1 -->
+                    <article class="card skill-card reveal">
+                        <div class="skill-card__icon" aria-hidden="true">🎨</div>
+                        <h3>Frontend Basics</h3>
+
+                        <div class="skill-bar">
+                            <div class="skill-bar__info">
+                                <span>HTML5 (Semantic Markup)</span>
+                                <span>90%</span>
+                            </div>
+                            <div class="skill-bar__track">
+                                <div class="skill-bar__fill" data-width="90%"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-bar">
+                            <div class="skill-bar__info">
+                                <span>CSS3 (Flexbox &amp; Grid)</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="skill-bar__track">
+                                <div class="skill-bar__fill" data-width="85%"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-bar">
+                            <div class="skill-bar__info">
+                                <span>JavaScript (ES6 &amp; DOM)</span>
+                                <span>75%</span>
+                            </div>
+                            <div class="skill-bar__track">
+                                <div class="skill-bar__fill" data-width="75%"></div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Skill Category 2 -->
+                    <article class="card skill-card reveal">
+                        <div class="skill-card__icon" aria-hidden="true">⚙️</div>
+                        <h3>Programming &amp; Logic</h3>
+
+                        <div class="skill-bar">
+                            <div class="skill-bar__info">
+                                <span>Java (OOP Concepts)</span>
+                                <span>75%</span>
+                            </div>
+                            <div class="skill-bar__track">
+                                <div class="skill-bar__fill" data-width="75%"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-bar">
+                            <div class="skill-bar__info">
+                                <span>REST APIs &amp; JSON</span>
+                                <span>70%</span>
+                            </div>
+                            <div class="skill-bar__track">
+                                <div class="skill-bar__fill" data-width="70%"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-bar">
+                            <div class="skill-bar__info">
+                                <span>Responsive Web Design</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="skill-bar__track">
+                                <div class="skill-bar__fill" data-width="85%"></div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Skill Category 3 -->
+                    <article class="card skill-card reveal">
+                        <div class="skill-card__icon" aria-hidden="true">🛠️</div>
+                        <h3>Tools &amp; Workflow</h3>
+                        <p class="skill-card__desc">Tools I use daily to write clean code, manage versions, and
+                            collaborate on assignments.</p>
+                        <div class="tag-list">
+                            <span class="tag">VS Code</span>
+                            <span class="tag">Git &amp; GitHub</span>
+                            <span class="tag">Figma</span>
+                            <span class="tag">NetBeans</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!--===========PROJECT SECTION==========-->
+        <section class="projects section" id="projects">
+            <div class="container">
+                <div class="section__header reveal">
+                    <span class="section__tag">Portfolio</span>
+                    <h2 class="section__title"> Featured Projects</h2>
+                    <p class="section__subtitle"> Filter by category or click <strong>View Details</strong> to inspect
+                        any project.</p>
+                </div>
+            </div>
+
+            <!--Category Filter Buttons-->
+            <div class="filter-buttons reveal" role="group" aria-label="Filter projects by category">
+                <button type="button" class="filter-btn active" data-filter="all">All</button>
+                <button type="button" class="filter-btn" data-filter="web">Web Apps</button>
+                <button type="button" class="filter-btn" data-filter="js">JavaScript</button>
+                <button type="button" class="filter-btn" data-filter="university">University</button>
+            </div>
+
+            <div class="projects__grid" id="projects-grid">
+                <!-- Project 1 -->
+                <article class="card project-card reveal" data-category="web js">
+                    <div class="project-card__banner banner-weather">
+                        <span class="project-card__emoji" aria-hidden="true">🌤️</span>
+                        <span class="project-card__category">Web App</span>
+                    </div>
+                    <div class="project-card__body">
+                        <h3>Live Weather Dashboard</h3>
+                        <p>A responsive weather forecast app fetching real-time city temperatures, humidity, and wind
+                            conditions using a public weather API.</p>
+                        <div class="tag-list">
+                            <span class="tag">HTML5</span>
+                            <span class="tag">CSS3</span>
+                            <span class="tag">Fetch API</span>
+                        </div>
+                        <div class="project-card__actions">
+                            <button type="button" class="btn btn--small btn--primary view-project-btn"
+                                data-title="Live Weather Dashboard"
+                                data-tech="HTML5, CSS3, Vanilla JavaScript, OpenWeather API"
+                                data-summary="Built a clean weather dashboard that lets users search any city worldwide, view current conditions, 5-day forecasts, and toggle Celsius/Fahrenheit units. Learned async/await, error handling, and dynamic DOM updates."
+                                data-live="#" data-code="#">
+                                View Details
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 2 -->
+                <article class="card project-card reveal" data-category="js web">
+                    <div class="project-card__banner banner-chatbot">
+                        <span class="project-card__emoji" aria-hidden="true">🤖</span>
+                        <span class="project-card__category">JavaScript</span>
+                    </div>
+                    <div class="project-card__body">
+                        <h3>Chatbot</h3>
+                        <p>A clean browser-based chat interface with instant replies, typing indicator, and keyboard
+                            shortcuts built entirely with vanilla JS.</p>
+                        <div class="tag-list">
+                            <span class="tag">HTML5</span>
+                            <span class="tag">CSS Grid</span>
+                            <span class="tag">JavaScript</span>
+                        </div>
+                        <div class="project-card__actions">
+                            <button type="button" class="btn btn--small btn--primary view-project-btn"
+                                data-title="Interactive Helper Chatbot"
+                                data-tech="HTML5, CSS3 Flexbox, Vanilla JavaScript"
+                                data-summary="Created a conversational UI widget supporting quick-reply chips, automatic scrolling, message timestamps, and rule-based smart responses. Practiced event delegation and clean component styling."
+                                data-live="#" data-code="#">
+                                View Details
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 3 -->
+                <article class="card project-card reveal" data-category="university">
+                    <div class="project-card__banner banner-defense">
+                        <span class="project-card__emoji" aria-hidden="true">🛡️</span>
+                        <span class="project-card__category">University</span>
+                    </div>
+                    <div class="project-card__body">
+                        <h3>Defense System Simulation</h3>
+                        <p>An object-oriented university coursework project modeling coordinated defense units with a
+                            central controller and real-time status alerts.</p>
+                        <div class="tag-list">
+                            <span class="tag">Java</span>
+                            <span class="tag">OOP</span>
+                            <span class="tag">Observer Pattern</span>
+                        </div>
+                        <div class="project-card__actions">
+                            <button type="button" class="btn btn--small btn--primary view-project-btn"
+                                data-title="Defense System Simulation"
+                                data-tech="Java, Swing UI, OOP &amp; Observer Pattern"
+                                data-summary="Designed a multi-window defense controller simulation for a university OOP module. Implemented the Observer design pattern to broadcast threat levels and coordinate multiple unit windows in sync."
+                                data-live="#" data-code="#">
+                                View Details
+                            </button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+            </div>
+        </section>
+
+        <!--===========CONTACT SECTION==========-->
+        <section class="contact section" id="contact">
+            <div class="container">
+                <div class="section__header reveal">
+                    <span class="section__tag">Contact</span>
+                    <h2 class="section__title">Let's Work Together</h2>
+                    <p class="section__subtitle">
+                        Let's connect! I'm always happy to meet new people, share ideas, and explore exciting opportunities.
+                    </p>
+                </div>
+
+                <div class="contact__grid">
+                    <div class="contact__info card reveal">
+                        <h3>Contact Information</h3>
+                        <p>
+                            Feel free to reach out through this form or connect with me directly via email or
+                            social platforms.
+                        </p>
+
+                        <div class="contact__item">
+                            <span class="contact__icon" aria-hidden="true">📧</span>
+                            <div>
+                                <strong>Email</strong>
+                                <p>kaveesha.nethu@example.com</p>
+                            </div>
+                        </div>
+
+                        <div class="contact__item">
+                            <span class="contact__icon" aria-hidden="true">📍</span>
+                            <div>
+                                <strong>Location</strong>
+                                <p>Colombo, Sri Lanka</p>
+                            </div>
+                        </div>
+
+                        <div class="contact__item">
+                            <span class="contact__icon" aria-hidden="true">🎓</span>
+                            <div>
+                                <strong>University Module</strong>
+                                <p>Internet Technologies &amp; Web Design</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <form class="contact__form card reveal" id="contact-form" novalidate>
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" name="name" placeholder="e.g., Kaveesha Silva" required />
+                            <small class="error-msg" id="name-error"></small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" placeholder="e.g., Kaveesha@example.com"
+                                required />
+                            <small class="error-msg" id="email-error"></small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="4" placeholder="Write your message here..."
+                                required></textarea>
+                            <small class="error-msg" id="message-error"></small>
+                        </div>
+
+                        <button type="submit" class="btn btn--primary btn--full">Send Message</button>
+                        <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+        <div class="container footer__content">
+            <p>&copy; <span id="year"></span> Kaveesha De Silva. Built with pure HTML, CSS &amp; JavaScript.</p>
+            <a href="#home" class="back-to-top" id="back-to-top" aria-label="Back to top">↑ Back to Top</a>
+        </div>
+    </footer>
+
+    <!-- ================= PROJECT DETAILS MODAL ================= -->
+    <div class="modal" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+        <div class="modal__backdrop" id="modal-backdrop"></div>
+        <div class="modal__content card">
+            <button type="button" class="modal__close" id="modal-close" aria-label="Close modal">&times;</button>
+            <span class="section__tag">Project Overview</span>
+            <h3 id="modal-title">Project Title</h3>
+            <p class="modal__tech" id="modal-tech"></p>
+            <p class="modal__summary" id="modal-summary"></p>
+            <div class="modal__actions">
+                <a href="#" class="btn btn--primary btn--small" id="modal-live" target="_blank"
+                    rel="noopener noreferrer">Live Demo</a>
+                <a href="#" class="btn btn--outline btn--small" id="modal-code" target="_blank"
+                    rel="noopener noreferrer">Source Code</a>
+            </div>
+        </div>
+    </div>
+
+    <!--Main JavaScript-->
+    <script src="app.js"></script>
+</body>
+
+</html>
