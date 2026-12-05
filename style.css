@@ -487,6 +487,16 @@ textarea {
     height: 116px;
 }
 
+.avatar-img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;       /* Making the photo round */
+  object-fit: cover;        /* Crop the photo without distorting it */
+  object-position: center;  /* Bring the face to the center */
+  border: 3px solid var(--accent);
+  box-shadow: 0 0 20px var(--accent-glow);
+}
+
 .code-snippet {
     padding: 1.25rem 1.4rem 1.6rem;
     font-family: "JetBrains Mono", monospace;
